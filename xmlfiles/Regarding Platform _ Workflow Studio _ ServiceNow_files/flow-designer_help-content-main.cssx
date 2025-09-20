@@ -1,0 +1,148 @@
+/** ---- Flow Designer Help Content ---- */
+.help-content-main
+.topictitle1 {
+font-size: 18px;
+margin-bottom: 5px;
+margin-left: 15px;
+font-weight: normal;
+}
+
+.help-content-main
+.context {
+font-size: 14px;
+margin: 0px;
+padding-top: 5px;
+padding-left: 15px;
+}
+
+.help-content-main
+p[id$="short-description"] {
+font-size: 14px;
+margin: 0px;
+padding-top: 5px;
+padding-left: 15px;
+}
+
+.help-content-main
+p[id$="inputs-description"] {
+padding-bottom: 5px;
+padding-left: 30px;
+}
+
+.help-content-main
+p[id$="outputs-description"] {
+padding-bottom: 5px;
+padding-left: 30px;
+}
+
+.help-content-main
+.sectiontitle {
+padding: 10px;
+font-size: 16px;
+}
+
+.help-content-main
+.dl {
+padding-bottom: 0px;
+margin-bottom: 0;
+}
+
+.help-content-main
+.dlterm {
+font-weight: bold;
+}
+
+.help-content-main
+.dd {
+padding-bottom: 15px;
+}
+
+.help-content-main
+.flow-designer-input-output {
+padding: 0px;
+margin: 0;
+}
+
+.help-content-main
+.parmname {
+font-weight: bold;
+font-size: inherit;
+}
+
+.help-content-main
+.uicontrol {
+font-weight: bold;
+font-size: inherit;
+}
+
+.help-content-main
+.note {
+background-color: #fafbfb;
+font-size: 12px;
+border-radius: 3px;
+border-style: dashed;
+border-color: rgb(48, 47, 47);
+border-width: 1px;
+padding: 10px;
+margin-top: 5px;
+margin-bottom: 10px;
+padding-bottom: 15px;
+padding-left: 15px;
+line-height: 15px;
+}
+
+.help-content-main
+.note__title {
+font-weight: bold;
+font-size: inherit;
+}
+
+.help-content-main
+.ph {
+font-size: inherit;
+color: inherit;
+margin: 0;
+padding: 0;
+}
+
+/* Task Topic Styles */
+
+.help-content-main
+.steps {
+padding-bottom: 0px;
+margin-bottom: 0;
+}
+
+.help-content-main
+.stepexpand {
+padding-bottom: 10px;
+}
+
+.help-content-main
+.postreq {
+font-size: 14px;
+margin: 0px;
+padding-top: 5px;
+padding-left: 15px;
+padding-bottom: 15px;
+}
+
+.help-content-main
+.relinfo {
+font-size: 16px;
+margin-bottom: 5px;
+margin-left: 15px;
+font-weight: normal;
+padding: 10px;
+background-color: #fafbfb;
+border-radius: 3px;
+border-style: solid;
+border-color: rgb(48, 47, 47);
+border-width: 1px;
+}
+
+.help-content-main
+.link {
+text-decoration: none;
+color: #057a91;
+}

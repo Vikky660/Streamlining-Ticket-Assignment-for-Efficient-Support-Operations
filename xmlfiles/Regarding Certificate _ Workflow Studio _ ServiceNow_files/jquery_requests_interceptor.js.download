@@ -1,0 +1,15 @@
+/*! RESOURCE: /scripts/jquery_requests_interceptor.js */
+(function (win) {
+	function getUserToken(wndw) {
+		return wndw && wndw.g_ck;
+	}
+	const userTokenHeader = 'X-UserToken';
+	if (win && win.jQuery) {
+		win.jQuery.ajaxSetup({
+			beforeSend(xhr) {
+				xhr.setRequestHeader(userTokenHeader, getUserToken(win));
+			}
+		});
+	}
+})(window);
+;
